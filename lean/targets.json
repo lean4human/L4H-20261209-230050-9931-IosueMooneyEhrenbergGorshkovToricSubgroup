@@ -24,6 +24,30 @@
           "value": "定理 4.4 用满足该重叠条件且具有这一规模的等权设计刻画完备互无偏基的存在性。若猜想成立，便可把这类设计的搜索范围缩小到射影环面的有限子群。"
         }
       },
+      "review": {
+        "boundary_cases": "At d equal to one the representative slice is trivial and the singleton design has mass one. Repetitions of moment indices are permitted, and the overlap condition ranges over distinct pairs.",
+        "correspondence": {
+          "conclusion": "The phase set is the exact carrier of an additive subgroup. The first-zero slice identifies this conclusion with a subgroup of the projective torus.",
+          "correspondence": "The target uses the classical contrapositive of the paper’s implication, with cardinality-scaled complex moments and two equivalent index pairings for multiset equality.",
+          "definitions": "Definitions 2.1, 2.4 and 2.5 supply the angle circle, its diagonal quotient and the design measure. Example 2.6 and Eq. (5) supply first-zero representatives and the finite moment test.",
+          "hypotheses": "Positive dimension, a finite set of d squared first-zero phase vectors, nonnegative normalized weights satisfying the second moments, and the prescribed overlap for distinct points.",
+          "reviewer": "site-review-NxvXY4Vhq7BKzfNgBelY52g8680p2O6AAHQUcQg8N2c",
+          "scope": "The audited proposition covers the entire Conjecture 4.9 in the fixed v3 paper. The dimension-six questions and the minimal-size questions have separate statements.",
+          "source_statement": "Conjecture 4.9, §4.3 on page 15 of arXiv:2311.13479v3, says that a d-squared projective toric 2-design which is not a subgroup cannot satisfy Eq. (25)."
+        },
+        "dependencies": "The target uses only Mathlib for the angle group, the unit complex character, finite sums, complex modulus and additive subgroups. The solution separately imports TrureTuring.",
+        "domains": "Positive natural d, finite sets of anchored angle vectors, real weights and complex moments. Source coordinates 1 through d correspond to Lean indices 0 through d minus one.",
+        "evidence": {
+          "audit_sha256": "710917e0137d1c37f4dcc797f85c6ed40c3c124f1d99dea4335ee0f2fea0fcf6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7a7a4909944cff0763471831846d13d3deaeb8ecf7c996d5d38db6e1e8590f6d"
+        },
+        "nonvacuity": "The singleton case, the prime-power group examples in §4.3 and the pinned dimension-27 example give compatible instances of the design premises.",
+        "preparer": "site-publication-b2d347df506c9e4065ba3643dfb6f5f00f40173d",
+        "reviewer": "site-review-NxvXY4Vhq7BKzfNgBelY52g8680p2O6AAHQUcQg8N2c",
+        "source_sha256": "a3dc890783db26c3b68ed4c7338763af1f67e233dc85f8da025cfe98b12105aa",
+        "target_digest": "16a5e749d94af326835bdeb599a8b92d5226cef933a2b86195c6839da28a270f"
+      },
       "source": {
         "authors": [
           "Joseph T. Iosue",
@@ -37,7 +61,7 @@
         "revision": "b2d347df506c9e4065ba3643dfb6f5f00f40173d",
         "sha256": "a3dc890783db26c3b68ed4c7338763af1f67e233dc85f8da025cfe98b12105aa"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "16a5e749d94af326835bdeb599a8b92d5226cef933a2b86195c6839da28a270f"
     }
   }
