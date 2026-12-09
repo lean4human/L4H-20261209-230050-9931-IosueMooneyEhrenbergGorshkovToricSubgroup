@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261209-230050-9931-IosueMooneyEhrenbergGorshkovToricSubgroup",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $d\\ge 1$ be an integer and put $T=\\mathbb{R}/(2\\pi\\mathbb{Z})$. The projective torus $P(T^d)$ is the quotient of $T^d$ by its diagonal circle. Let $X\\subset P(T^d)$ be a finite projective toric $2$-design of size $d^2$. Represent each point by its phase vector with first coordinate zero. Suppose that for all distinct $\\phi,\\theta\\in X$,\n\n$$\\left|\\sum_{j=1}^d e^{i(\\phi_j-\\theta_j)}\\right|^2\\in\\{0,d\\}.$$\n\nMust $X$ be an additive subgroup of $P(T^d)$?",
+          "title": "Iosue–Mooney–Ehrenberg–Gorshkov Conjecture 4.9 on subgroups of projective toric 2-designs",
+          "value": "Theorem 4.4 characterizes the existence of complete sets of mutually unbiased bases using uniformly weighted designs of this size with the stated overlaps. A positive answer would restrict the search for such designs to finite subgroups of the projective torus."
+        },
+        "zh": {
+          "statement": "设 $d\\ge 1$ 为整数，令 $T=\\mathbb{R}/(2\\pi\\mathbb{Z})$。射影环面 $P(T^d)$ 是 $T^d$ 对其对角圆周子群取商所得的群。设 $X\\subset P(T^d)$ 是一个恰有 $d^2$ 个点的有限射影环面 $2$-设计。以首坐标为零的相位向量表示每个点。假设对所有不同的 $\\phi,\\theta\\in X$，都有\n\n$$\\left|\\sum_{j=1}^d e^{i(\\phi_j-\\theta_j)}\\right|^2\\in\\{0,d\\}.$$\n\n$X$ 是否一定是 $P(T^d)$ 的加法子群？",
+          "title": "Iosue–Mooney–Ehrenberg–Gorshkov 猜想 4.9：射影环面 2-设计的子群性质",
+          "value": "定理 4.4 用满足该重叠条件且具有这一规模的等权设计刻画完备互无偏基的存在性。若猜想成立，便可把这类设计的搜索范围缩小到射影环面的有限子群。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Joseph T. Iosue",
+          "T. C. Mooney",
+          "Adam Ehrenberg",
+          "Alexey V. Gorshkov"
+        ],
+        "locator": "arXiv:2311.13479v3, §4.3, Conjecture 4.9, printed and PDF p. 15. The overlap condition is Eq. (25) in §4.2, p. 13.",
+        "path": "README.md",
+        "prior_credit": "Iosue, Mooney, Ehrenberg and Gorshkov state Conjecture 4.9 and give the MUB correspondence in Theorem 4.4. TrureTuring's fixed declaration ProjectiveToricDesignNonGroup.result exhibits a uniformly weighted counterexample with 729 points in dimension 27. The counterexample contains the zero phase vector, so it also refutes the conjecture with that additional hypothesis.",
+        "revision": "b2d347df506c9e4065ba3643dfb6f5f00f40173d",
+        "sha256": "a3dc890783db26c3b68ed4c7338763af1f67e233dc85f8da025cfe98b12105aa"
+      },
+      "state": "preparing",
+      "target_digest": "16a5e749d94af326835bdeb599a8b92d5226cef933a2b86195c6839da28a270f"
+    }
+  }
 }
