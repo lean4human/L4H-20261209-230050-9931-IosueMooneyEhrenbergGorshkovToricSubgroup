@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension one is included. The use of d squared and a finite coordinate set concerns positive finite d.",
+      "clause": "dimension",
+      "conclusion": "The subgroup implication is demanded for every admitted d once all design premises hold.",
+      "definitions": "The paper has d coordinate indices. Lean uses natural numbers and the index type Fin d.",
+      "dependencies": "Mathlib Fin d has the source number of coordinates, indexed from zero instead of one.",
+      "hypotheses": "The lower bound d at least one is precisely the positive dimension proof hd.",
+      "nonvacuity": "The one-dimensional zero singleton with weight one meets the moments and has no distinct pairs.",
+      "quantifiers": "Every positive finite dimension belongs to the universal quantifier in the frozen proposition.",
+      "scope_and_credit": "Conjecture 4.9 and Definition 2.1 of the cited paper fix the positive finite dimension scope.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When d equals one the diagonal is the entire circle and the representative slice is trivial.",
+      "clause": "representatives",
+      "conclusion": "An ambient additive subgroup contained in the slice corresponds to a subgroup of the quotient.",
+      "definitions": "Subtracting the first phase from each coordinate gives an additive isomorphism from the diagonal quotient to the first-zero slice.",
+      "dependencies": "Mathlib Real.Angle models the additive real circle modulo 2π, with pointwise addition on functions.",
+      "hypotheses": "The frozen implication explicitly requires every listed phase vector to lie in that slice.",
+      "nonvacuity": "Every quotient class has exactly one first-zero vector, obtained by cancelling its first phase.",
+      "quantifiers": "Every point of X is interpreted in the projective torus of the current dimension d.",
+      "scope_and_credit": "Definition 2.4 and the discussion before Eq. (5) give the quotient and representative convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For d equal to one, the representative constraint fixes the entire phase vector at zero.",
+      "clause": "first-coordinate",
+      "conclusion": "The representative condition identifies the subgroup conclusion with the one in the projective torus.",
+      "definitions": "The zero Fin index represents the first source coordinate, and angle zero is taken modulo 2π.",
+      "dependencies": "The bound hd provides the first Fin index and the phase coordinates use Mathlib Real.Angle.",
+      "hypotheses": "The first phase of each representative is fixed at zero. The point set can omit the zero vector.",
+      "nonvacuity": "Subtracting the first phase always constructs an eligible representative of the same projective point.",
+      "quantifiers": "The representative constraint ranges over each phase vector in X in every positive dimension.",
+      "scope_and_credit": "The paper uses this normalization in Example 2.6 and the paragraph immediately preceding Eq. (5).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Positive d forces nonemptiness. The lower boundary d equal to one forces exactly one point.",
+      "clause": "size-and-order",
+      "conclusion": "The conclusion concerns the entire design of the prescribed cardinality and moment order.",
+      "definitions": "Finset cardinality counts distinct projective points because the chosen representative map is bijective.",
+      "dependencies": "Mathlib provides finite-set cardinality. WeightedDesign2 expresses the order-two instance of Eq. (5).",
+      "hypotheses": "Exactly d squared points and the order-two moments are explicit premises of the frozen target.",
+      "nonvacuity": "The prime-power examples before Proposition 4.6 exhibit the size and overlap. The dimension-one singleton also meets the premises.",
+      "quantifiers": "The implication ranges over all finite sets X and all real weight assignments used as design witnesses.",
+      "scope_and_credit": "The size comes from Conjecture 4.9. The different cardinality in the minimal-design questions has separate scope.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In dimension one the sole point has weight one. In higher dimensions the moment and overlap constraints force strictly positive mass.",
+      "clause": "weights",
+      "conclusion": "The conclusion is about X, and any one assignment of design weights suffices for its premise.",
+      "definitions": "Each normalized point mass is represented by multiplying it by the positive cardinality of X.",
+      "dependencies": "At a fixed point of X, Eq. (5) gives weighted sums d and 2d²−d of the squared modulus and fourth power. Subtracting d times the first from the second kills off-diagonal terms by Eq. (25), giving mass 1/d² for d greater than one.",
+      "hypotheses": "The equal-index moment fixes total scaled mass at X.card because its phase is identically zero.",
+      "nonvacuity": "A uniformly weighted witness uses scaled weight one. The registered counterexample uses such a witness.",
+      "quantifiers": "The real function w may be arbitrary off X. Its restriction to X witnesses the weighted design condition.",
+      "scope_and_credit": "Definition 2.5 permits weighted measures. The paper uses weighted counting measures and specifies uniform weights in Theorem 4.4.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-equal index tuple recovers total mass. Reversed pairs still agree, and repeated indices retain multiplicity.",
+      "clause": "moment",
+      "conclusion": "The two branches specify the entire required moment identity as an antecedent of the subgroup implication.",
+      "definitions": "The direct and swapped pairings capture equality of the two two-element multisets with their multiplicities.",
+      "dependencies": "Mathlib Real.Angle.toCircle gives the unit complex exponential. The finite sum and both right-hand sides are in ℂ.",
+      "hypotheses": "The weighted complex sum has both positive a phases and both negative b phases. Scaling changes one to X.card.",
+      "nonvacuity": "An all-equal index tuple exists for every positive d. The fixed uniform design supplies moments with scaled weights one.",
+      "quantifiers": "The four indices range independently over Fin d, including repeated indices and the first coordinate.",
+      "scope_and_credit": "This is Eq. (5a–b) at order two. The same pairings occur in the pinned uniform upstream definition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The singleton has no distinct pairs. At a coincident pair the squared modulus is d squared, outside the required check.",
+      "clause": "overlap",
+      "conclusion": "The overlap is the final antecedent in the contrapositive wording of the paper conjecture.",
+      "definitions": "The expression sums the unit exponential of each phase difference over all d coordinates and squares its modulus.",
+      "dependencies": "Mathlib complex norm supplies the modulus of the finite sum of values of Real.Angle.toCircle.",
+      "hypotheses": "The unnormalized squared modulus equals either zero or d, with the same phase-difference order as the source.",
+      "nonvacuity": "The fixed dimension-27 example provides a witness to compatibility with both the moments and overlap condition.",
+      "quantifiers": "Both phase vectors range over X and distinctness is the premise for every pair, as in Eq. (25).",
+      "scope_and_credit": "Theorem 4.4 states Eq. (25). Conjecture 4.9 refers directly to that overlap equation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In dimension one the sole anchored singleton is a subgroup. The same universal conclusion includes dimension 27.",
+      "clause": "subgroup",
+      "conclusion": "The source says a non-subgroup fails Eq. (25). The classical contrapositive asks if compliance with Eq. (25) entails subgroup structure.",
+      "definitions": "The first-zero slice is an additive copy of the projective torus, with addition inherited from the product of circles.",
+      "dependencies": "Mathlib AddSubgroup supplies identity, inverses and closure. Equality of coerced sets ties the conclusion to X.",
+      "hypotheses": "The principal implication uses the first-coordinate, size, moment and overlap premises. The subgroup conclusion implies zero belongs to X.",
+      "nonvacuity": "The registered 27-dimensional example satisfies the premises and its failure of additive closure rules out the carrier equality.",
+      "quantifiers": "For every positive dimension and eligible X, the requested subgroup has exactly X as its carrier.",
+      "scope_and_credit": "The four named authors posed Conjecture 4.9. TrureTuring provides the separately attributed dimension-27 refutation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7a7a4909944cff0763471831846d13d3deaeb8ecf7c996d5d38db6e1e8590f6d",
+  "repository": "lean4human/L4H-20261209-230050-9931-IosueMooneyEhrenbergGorshkovToricSubgroup",
+  "reviewer_operation": "site-review-NxvXY4Vhq7BKzfNgBelY52g8680p2O6AAHQUcQg8N2c",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The eight clause pairs link the full conclusion and premises of Conjecture 4.9 and the definitions and referenced Eqs. (5) and (25) to the frozen README and Target.lean. They account for the dimension, representative model, design strength and size, weight normalization, both moment branches, distinct-pair overlap, and the exact subgroup carrier. A witnessing point measure can be scaled by the nonzero set size and used as the weight argument of the universal implication. The contrapositive retains the conjecture’s logical direction.",
+  "source_digest": "a3dc890783db26c3b68ed4c7338763af1f67e233dc85f8da025cfe98b12105aa",
+  "target_id": "proposition"
+}
